@@ -9,6 +9,12 @@
 <meta property="og:description" content="Como começar a namorar, o que fazer no namoro e um Desafio de 21 dias para o casal. Por R$ 19,90.">
 <meta property="og:image" content="https://0912guilherme-lgtm.github.io/previas/amor-que-dura/img/capa-vitrine.jpg">
 <meta property="og:type" content="product">
+<!-- Meta Pixel (TIZONI01) -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','2351549605382846');fbq('track','PageView');fbq('track','ViewContent',{content_name:'Amor que Dura',value:19.90,currency:'BRL'});
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2351549605382846&ev=PageView&noscript=1" alt=""></noscript>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -354,6 +360,7 @@ footer p{margin:0 0 6px}
 <script>
 // leva os parâmetros do link de afiliado (src, utm, etc.) para o checkout
 (function(){var q=location.search;if(q){document.querySelectorAll('a.comprar').forEach(function(a){a.href+=(a.href.indexOf('?')>-1?'&':'?')+q.slice(1)})}
+document.querySelectorAll('a.comprar').forEach(function(a){a.addEventListener('click',function(){try{fbq('track','InitiateCheckout',{content_name:'Amor que Dura',value:19.90,currency:'BRL'})}catch(e){}})});
 var b=document.getElementById('barra'),h=document.querySelector('.heroi'),o=document.getElementById('oferta');
 function v(){var y=h.getBoundingClientRect().bottom<0,r=o.getBoundingClientRect(),na=r.top<innerHeight&&r.bottom>0;b.classList.toggle('on',y&&!na)}
 addEventListener('scroll',v,{passive:true});v();})();
